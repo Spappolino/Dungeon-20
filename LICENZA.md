@@ -32,4 +32,4 @@ Alcune parti non sono dell'autore e restano sotto le licenze dei loro autori.
 - L'illustrazione degli stivali alati è di Paper Quest (Temel Brothers).
 - La foto del golem di roccia dentro i dadi è di Iridechocobosforfun (https://old.reddit.com/user/Iridechocobosforfun), dal suo post https://old.reddit.com/r/DnD/comments/aojn6a/ocart_the_most_adorable_rock_golem/.
 - L'icona della mappa arrotolata (Mondo) è di Vecteezy, https://www.vecteezy.com.
-- Gli oggetti dipinti e le immagini dell'editor (pacchetti per Dungeondraft) non sono dentro il programma: li tiene il master, ognuno con la sua licenza. I crediti sono mostrati nell'app.
+- Gli oggetti dipinti e le immagini dell'editor (pacchetti per Dungeondraft) non sono dentro il programma: li tiene il master, ognuno con la sua licenza e i suoi crediti.
