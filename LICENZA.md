@@ -28,6 +28,7 @@ Alcune parti non sono dell'autore e restano sotto le licenze dei loro autori.
 
 - Il programma contiene materiale dal System Reference Document 5.2 ("SRD 5.2") di Wizards of the Coast LLC, disponibile su https://www.dndbeyond.com/srd. L'SRD 5.2 è concesso con la licenza Creative Commons Attribution 4.0 International, disponibile su https://creativecommons.org/licenses/by/4.0/legalcode.
 - Le librerie three.js, cannon-es, polygon-clipping, splaytree, robust-predicates e ws sono concesse con licenza MIT.
+- La riduzione del rumore nella voce è di RNNoise (Mozilla, Jean-Marc Valin, Xiph.Org Foundation, Mark Borgerding), con licenza BSD a 3 clausole: il testo è in renderer/vendor/RNNOISE-LICENZA.txt, dentro il programma. La versione WebAssembly è di Jitsi (@jitsi/rnnoise-wasm), con licenza Apache 2.0.
 - Electron è concesso con licenza MIT. Chromium è concesso con le licenze elencate in LICENSES.chromium.html, dentro il programma.
 - L'illustrazione degli stivali alati è di Paper Quest (Temel Brothers).
 - La foto del golem di roccia dentro i dadi è di Iridechocobosforfun (https://old.reddit.com/user/Iridechocobosforfun), dal suo post https://old.reddit.com/r/DnD/comments/aojn6a/ocart_the_most_adorable_rock_golem/.
