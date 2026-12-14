@@ -1,8 +1,8 @@
-# Licenza di TavoloDnD
+# Licenza di Dungeon20
 
 Copyright © 2026 Spappolino. Tutti i diritti riservati.
 
-TavoloDnD (il programma, il suo codice e i file che lo accompagnano: d'ora in poi "il programma") appartiene all'autore. Questa licenza dice cosa puoi farci.
+Dungeon20 (il programma, il suo codice e i file che lo accompagnano: d'ora in poi "il programma") appartiene all'autore. Questa licenza dice cosa puoi farci.
 
 ## Cosa puoi fare
 
