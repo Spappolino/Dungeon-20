@@ -1,10 +1,10 @@
-# Dungeon 20
+# Dungeon20
 
 Tavolo virtuale per giocare di ruolo con il proprio gruppo (regole della quinta edizione, SRD 5.2): il master crea il tavolo, i giocatori si collegano al suo indirizzo.
 
 ## Scarica
 
-**[⬇ Scarica TavoloDnD.exe](https://github.com/Spappolino/Dungeon-20/releases/latest/download/TavoloDnD.exe)** (Windows, circa 175 MB)
+**[⬇ Scarica Dungeon20.exe](https://github.com/Spappolino/Dungeon-20/releases/latest/download/Dungeon20.exe)** (Windows, circa 175 MB)
 
 - Mettilo in una cartella tua (non in Programmi) e avvialo. La prima volta si scompatta accanto a sé (circa 480 MB), poi parte subito.
 - Si aggiorna da solo: a ogni avvio controlla se c'è una versione nuova, la scarica e si riavvia.
