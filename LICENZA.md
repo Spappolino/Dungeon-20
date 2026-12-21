@@ -26,8 +26,10 @@ Il programma è dato "così com'è", senza garanzie di alcun tipo. L'autore non 
 
 Alcune parti non sono dell'autore e restano sotto le licenze dei loro autori.
 
-- Il programma contiene materiale dal System Reference Document 5.2 ("SRD 5.2") di Wizards of the Coast LLC, disponibile su https://www.dndbeyond.com/srd. L'SRD 5.2 è concesso con la licenza Creative Commons Attribution 4.0 International, disponibile su https://creativecommons.org/licenses/by/4.0/legalcode.
+- Il programma usa le regole della quinta edizione del 2014. Questo lavoro include materiale del System Reference Document 5.1 ("SRD 5.1") di Wizards of the Coast LLC disponibile al sito https://dnd.wizards.com/it/resources/systems-reference-document. L'SRD 5.1 è concesso in licenza sotto l'Attribuzione 4.0 Internazionale di Creative Commons disponibile al sito https://creativecommons.org/licenses/by/4.0/legalcode.it. Vengono da lì classi, razze, privilegi, armi, armature, incantesimi, condizioni e mostri; i testi sono stati raccolti in una tabella e in qualche punto abbreviati o corretti.
+- Le tabelle numeriche delle regole del 2014 vengono in parte da 5e-database (https://github.com/5e-bits/5e-database), con licenza MIT.
 - Le librerie three.js, cannon-es, polygon-clipping, splaytree, robust-predicates e ws sono concesse con licenza MIT.
+- Per entrare col codice del tavolo il programma usa PeerJS, con eventemitter3, peerjs-js-binarypack e sdp, tutte con licenza MIT, e webrtc-adapter (The WebRTC project authors), con licenza BSD a 3 clausole: il testo è in node_modules/webrtc-adapter/LICENSE.md, dentro il programma. Il primo contatto tra i giocatori e il master passa dal server pubblico gratuito di PeerJS (0.peerjs.com).
 - La riduzione del rumore nella voce è di RNNoise (Mozilla, Jean-Marc Valin, Xiph.Org Foundation, Mark Borgerding), con licenza BSD a 3 clausole: il testo è in renderer/vendor/RNNOISE-LICENZA.txt, dentro il programma. La versione WebAssembly è di Jitsi (@jitsi/rnnoise-wasm), con licenza Apache 2.0.
 - Electron è concesso con licenza MIT. Chromium è concesso con le licenze elencate in LICENSES.chromium.html, dentro il programma.
 - L'illustrazione degli stivali alati è di Paper Quest (Temel Brothers).
